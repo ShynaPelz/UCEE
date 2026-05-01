@@ -1,0 +1,369 @@
+* {
+    box-sizing: border-box;
+}
+
+.Register {
+    padding: 10px;
+    background-color: #E61704;
+    border: none;
+    text-decoration: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+.Register:hover {
+    color: white;
+}
+
+.first-container {
+    padding-top: 130px;
+}
+
+.details {
+    font-size: 15px;
+    color: #333333;
+    line-height: 30px;
+}
+
+.insurance {
+    font-size: 12px;
+}
+
+.App-screen-img {
+    max-width: 50%;
+    padding-bottom: 30px;
+}
+
+.title {
+    font-size: 35px;
+    color: #E61704;
+}
+
+.space {
+    margin-top: 200px;
+}
+
+.bg-colour {
+    background-color: #FF170005;
+    padding: 30px 0px;
+}
+
+.distances {
+    margin-top: 100px;
+}
+
+.distance {
+    margin-top: 100px;
+    padding-bottom: 30px;
+}
+
+.img {
+    max-width: 70%;
+}
+
+.save-img {
+    max-width: 70%;
+}
+
+.save-title {
+    color: #E61704;
+}
+
+.sub-title {
+    font-size: 26px;
+}
+
+.third-container-title {
+    font-size: 30px;
+    color: #E61704;
+    margin-left: 180px;
+}
+
+.btn-container {
+    margin-left: 180px;
+}
+
+.sub-topic {
+    font-size: 25px;
+    margin-left: 10px;
+}
+
+.about {
+    line-height: 35px;
+    font-size: 14px;
+    max-width: 85%;
+}
+
+.learn-more-btn {
+    padding: 12px;
+    background-color: #E61704;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.learn-more-btn:hover {
+    color: white;
+}
+
+.topic {
+    font-size: 26px; 
+    margin-left: 50px;
+}
+
+.btn-container-2 {
+    margin-left: 140px;
+}
+
+.open {
+    font-size: 25px;
+}
+
+.open-details {
+    font-size: 15px;
+}
+
+.last-btn {
+    padding: 15px;
+    background-color: #E61704;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+.last-btn:hover {
+    color: white;
+}
+
+.image {
+    max-width: 80%;
+}
+
+.footer {
+    background-color: #F5F5F5;
+}
+
+.border-container {
+    border-bottom: 1px solid; 
+    border-color: #6C757D
+}
+
+.footer-titles {
+    font-size: 15px;
+    margin: 0px;
+}
+
+.footer-detail {
+    display: flex; 
+    flex-direction: column; 
+    gap: 6px;
+}
+
+.footer-contact {
+    display: flex; 
+    flex-direction: column;
+}
+
+.footer-details {
+    color: #55595c;
+    font-size: 14px;
+}
+
+.footer-details:hover {
+    color: #E61704;
+}
+
+.about-img {
+    max-width: 90%;
+}
+
+.titles {
+    text-align: center;
+    color: #E61704;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.about-company {
+    font-size: 14px;
+    line-height: 30px;
+}
+
+.services-title {
+    max-width: 50%;
+}
+
+.about-services {
+    text-align: center;
+    line-height: 30px;
+    font-size: 14px;
+    max-width: 40%;
+}
+
+.enquiries {
+    font-size: 14px;
+    line-height: 30px;
+    max-width: 93%;
+}
+
+.Explore {
+    font-size: 14px;
+    line-height: 40px;
+}
+
+.login {
+    margin-top: 130px;
+}
+
+.bg-col-2 {
+    background-color: #FFC0CB;
+    position: fixed;
+    top: 0px;
+    bottom: 0px;
+    right: 0px;
+}
+
+
+
+.animate {
+    animation: slide 5s ease-in-out 1s infinite;
+    max-width: 80%;
+    margin-top: 90px;
+}
+
+@keyframes slide {
+    0% {
+        transform: translateY(.3rem);
+    }
+    50% {
+        transform: translateY(2rem);
+    }
+    100% {
+        transform: translateY(.3rem);
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .space {
+        margin-top: 10px;
+        text-align: center;
+    }
+    .responsive-size{
+        text-align: center;
+        font-size: 50px;
+    }
+    .App-screen-img {
+        margin-top: 80px;
+        max-width: 70%;
+    }
+    .title {
+        font-size: 20px;
+    }
+    .distances {
+        margin-top: 0px;
+    }
+    .text-sizing {
+        font-size: 20px;
+    }
+    .about {
+        font-size: 16px;
+        margin-top: 10px;
+    }
+    .img {
+        max-width: 80%;
+        height: auto;
+    }
+    .img-container {
+        text-align: center;
+    }
+    .save-title {
+        font-size: 20px;
+    }
+    .sub-title {
+        font-size: 18px;
+    }
+    .distance {
+        margin-top: 80px;
+    }
+    .third-container-title {
+        font-size: 20px;
+    }
+    .btn-container {
+        margin-left: 120px;
+    }
+    .sub-topic {
+        font-size: 18px;
+    }
+    .topic {
+        font-size: 18px;
+    }
+    .btn-container-2 {
+        margin-left: 130px;
+    }
+    .open {
+        font-size: 18px;
+    }
+    .image {
+        max-width: 100%;
+    }
+    .footer-space {
+        padding: 0px 40px;
+    }
+    .spacing {
+        row-gap: 20px;
+    }
+    .about-img {
+        max-width: 100%;
+        margin: 40px 0px 0px 0px;
+    }
+    .size {
+        font-size: 50px;
+    }
+    .about-company {
+        font-size: 15px;
+        line-height: 35px;
+    }
+    .titles {
+        font-size: 20px;
+        margin: 40px 0px 0px 0px;
+    }
+    .services-title {
+        font-size: 22px;
+        max-width: 100%;
+    }
+    .about-services {
+        font-size: 15px;
+        max-width: 100%;
+    }
+    .Explore {
+        font-size: 17px;
+    }
+}
+
+@media only screen and (max-width: 992px) {
+    .third-container-title {
+        margin-left: 130px;
+    }
+    .about {
+        max-width: 99%;
+    }
+    .co {
+        display: flex;
+        flex-direction: column;
+    }
+     
+    .login {
+        margin-top: 170px;
+        padding: 0px 20px;
+    }
+}
+
+@media only screen and (max-width: 1024px) {
+    .animate {
+        max-width: 90%;
+    }
+}
